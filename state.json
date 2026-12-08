@@ -1,19 +1,19 @@
 {
   "version": 3,
   "cursor": 1,
-  "pending": false,
+  "pending": true,
   "failure_streak": 0,
   "day": "2026-12-08",
-  "day_reserved": 12,
+  "day_reserved": 18,
   "free_cycle": "2026-12-09T02:51:58.972Z",
-  "cycle_reserved": 691,
+  "cycle_reserved": 697,
   "utc_month": "2026-12",
-  "month_reserved": 180,
-  "last_run": "2026-12-08T04:55:37.312723+00:00",
+  "month_reserved": 186,
+  "last_run": "2026-12-08T10:50:03.597291+00:00",
   "quota": {
-    "free": 310,
+    "free": 308,
     "free_resets_at": "2026-12-09T02:51:58.972Z",
-    "utc_month_spend": 178
+    "utc_month_spend": 180
   },
-  "status": "ok"
+  "status": "reserved"
 }
