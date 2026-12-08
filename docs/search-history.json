@@ -8968,5 +8968,83 @@
     "minimum_cny": 8431,
     "fetched_at": "2026-12-08T04:56:02.831Z",
     "cached": false
+  },
+  {
+    "checked_at": "2026-12-08T10:50:10.272804+00:00",
+    "query": {
+      "origin": "SHA",
+      "city": "ROM",
+      "kind": "outbound"
+    },
+    "offer_count": 29,
+    "criteria_version": 5,
+    "minimum_cny": 4627,
+    "fetched_at": "2026-12-08T10:50:10.217Z",
+    "cached": false
+  },
+  {
+    "checked_at": "2026-12-08T10:50:13.959037+00:00",
+    "query": {
+      "origin": "SHA",
+      "city": "ROM",
+      "kind": "inbound"
+    },
+    "offer_count": 26,
+    "criteria_version": 5,
+    "minimum_cny": 3859,
+    "fetched_at": "2026-12-08T10:50:13.894Z",
+    "cached": false
+  },
+  {
+    "checked_at": "2026-12-08T10:50:17.859806+00:00",
+    "query": {
+      "origin": "SHA",
+      "city": "MIL",
+      "kind": "return"
+    },
+    "offer_count": 14,
+    "criteria_version": 5,
+    "minimum_cny": 7749,
+    "fetched_at": "2026-12-08T10:50:17.795Z",
+    "cached": false
+  },
+  {
+    "checked_at": "2026-12-08T10:50:20.502590+00:00",
+    "query": {
+      "origin": "SHA",
+      "city": "MIL",
+      "kind": "outbound"
+    },
+    "offer_count": 45,
+    "criteria_version": 5,
+    "minimum_cny": 4639,
+    "fetched_at": "2026-12-08T10:50:20.431Z",
+    "cached": false
+  },
+  {
+    "checked_at": "2026-12-08T10:50:27.347707+00:00",
+    "query": {
+      "origin": "SHA",
+      "city": "MIL",
+      "kind": "inbound"
+    },
+    "offer_count": 30,
+    "criteria_version": 5,
+    "minimum_cny": 4106,
+    "fetched_at": "2026-12-08T10:50:27.296Z",
+    "cached": false
+  },
+  {
+    "checked_at": "2026-12-08T10:50:32.403222+00:00",
+    "query": {
+      "origin": "SHA",
+      "city": "ROM",
+      "kind": "return"
+    },
+    "offer_count": 24,
+    "criteria_version": 5,
+    "minimum_cny": 7817,
+    "fetched_at": "2026-12-08T10:50:32.332Z",
+    "cached": false
   }
 ]
