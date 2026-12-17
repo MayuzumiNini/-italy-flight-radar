@@ -1,0 +1,25 @@
+name: Museum connectivity check
+on:
+  push:
+    paths: ['.github/workflows/museum-check.yml']
+  workflow_dispatch:
+permissions: {}
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 2
+    steps:
+      - name: Verify response format with sample parameters
+        run: |
+          python3 - <<'PY'
+          import datetime as dt, urllib.request, json
+          day = (dt.date.today()+dt.timedelta(days=21)).strftime('%d/%m/%Y')
+          url = 'https://tickets.museivaticani.va/api/search/result?lang=en&visitorNum=1&visitDate='+day+'&area=1&who=1&page=0'
+          with urllib.request.urlopen(url,timeout=20) as r:
+              if r.headers.get_content_type()!='application/json':
+                  raise SystemExit('No JSON response')
+              rows=json.load(r)['visits']
+              if not any(x.get('name')=='Vatican Museums - Admission Ticket' and x.get('availability') for x in rows):
+                  raise SystemExit('Admission status not confirmed')
+              print('Admission status readable')
+          PY
