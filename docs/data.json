@@ -32049,7 +32049,7 @@
       "cached": false
     }
   ],
-  "status": "ok",
+  "status": "reserved",
   "notification": {
     "channel": "github_issue",
     "delivery_receipts": "notifications.json",
@@ -36763,10 +36763,10 @@
     }
   ],
   "low_prices": [],
-  "updated_at": "2026-12-19T03:26:13.613891+00:00",
+  "updated_at": "2026-12-19T09:47:20.310212+00:00",
   "quota": {
-    "free": 900,
+    "free": 898,
     "free_resets_at": "2027-01-09T02:51:58.972Z",
-    "utc_month_spend": 298
+    "utc_month_spend": 300
   }
 }
