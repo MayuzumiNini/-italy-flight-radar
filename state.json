@@ -1,7 +1,7 @@
 {
   "version": 3,
   "cursor": 1,
-  "pending": true,
+  "pending": false,
   "failure_streak": 0,
   "day": "2026-12-19",
   "day_reserved": 6,
@@ -11,9 +11,9 @@
   "month_reserved": 300,
   "last_run": "2026-12-19T03:25:48.044751+00:00",
   "quota": {
-    "free": 904,
+    "free": 900,
     "free_resets_at": "2027-01-09T02:51:58.972Z",
-    "utc_month_spend": 294
+    "utc_month_spend": 298
   },
-  "status": "reserved"
+  "status": "ok"
 }
